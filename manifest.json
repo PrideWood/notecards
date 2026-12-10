@@ -1,0 +1,9 @@
+{
+  "id": "notecards",
+  "name": "NoteCards",
+  "version": "0.3.0",
+  "minAppVersion": "1.8.0",
+  "description": "Export manually paginated Markdown notes as fixed-size PNG cards.",
+  "author": "NoteCards",
+  "isDesktopOnly": true
+}

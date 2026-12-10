@@ -1,0 +1,21 @@
+{
+  "name": "notecards",
+  "version": "0.3.0",
+  "private": true,
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc --noEmit && node esbuild.config.mjs production",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "mdast-util-from-markdown": "2.0.3",
+    "mdast-util-gfm-table": "2.0.0",
+    "micromark-extension-gfm-table": "2.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "esbuild": "0.27.3",
+    "obsidian": "1.12.3",
+    "typescript": "5.9.3"
+  }
+}
